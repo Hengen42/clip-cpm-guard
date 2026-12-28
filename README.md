@@ -43,6 +43,8 @@ pytest -v
 - **Need the ready-to-run agency stack?** The full [Clipping Agency Bot-Audit & CPM Payout Toolkit](https://whop.com/hengen/clipping-agency-cpm-audit-kit/) packages batch CSV auditing, an importable n8n workflow JSON, Google Sheets payout ledger templates, and full pytest suite out of the box.
 - **Custom automation & backend engineering:** [hengen.com.tr](https://hengen.com.tr)
 
+- **Free n8n + Python Automation Vault ($0 bundle with 3 n8n templates + both MIT guards):** [whop.com/hengen/free-automation-vault](https://whop.com/hengen/free-automation-vault/)
+
 ## License
 
 MIT
